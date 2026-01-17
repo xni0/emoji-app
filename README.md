@@ -20,7 +20,7 @@ A simple React application that allows users to provide feedback by selecting an
    ```bash
    npm install
    ````
-2. Install the app
+2. Install the app:
   ```bash
   npm run dev
   ````
